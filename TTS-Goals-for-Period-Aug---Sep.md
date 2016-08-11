@@ -1,6 +1,6 @@
 Hi, guys 
 We shall be using this space to officially communicate ideas to further our research in TTS. 
-I would like to begin by congratulating and Thanking Harshwin and Pavan for their efforts in building STRAIGHT based HTS systems for Kannada and Hindi. Thanks to their efforts we have a lot of interesting things that we can now pursue. With this, I promise to expose Harshwin and Pavan to a lot more involved signal processing, to the best of my ability. I would like to point out that we need cover some more distance before this project can add flavor to all our resumes. 
+I would like to begin by congratulating and Thanking Harshwin and Pavan for their efforts in building STRAIGHT based HTS systems for Kannada and Hindi. Thanks to their efforts we have a lot of interesting things that we can now pursue. With this, I promise to expose Harshwin and Pavan to a lot more involved signal processing, to the best of my ability. I would like to point out that we need to cover some more distance before this project can add flavor to all our resumes. 
 :)
 
 The goal for the period Aug-Sep will be to incorporate Riesz based Vocoder in place of STRAIGHT in the existing TTS synthesis systems for Kannada and Hindi (hopefully even Tamil). Before we do that, Here is the list of all the things we should be doing (Please communicate if you think I have missed some points or if you differ with this plan...it is necessary that all of us understand how the team is moving forward):
